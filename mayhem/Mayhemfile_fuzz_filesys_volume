@@ -1,0 +1,9 @@
+project: savantenvs/osal
+target: fuzz-filesys-volume
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-filesys-volume/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_filesys_volume
+    libfuzzer: true
+    timeout: 10
