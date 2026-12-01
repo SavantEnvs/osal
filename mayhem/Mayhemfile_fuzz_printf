@@ -1,0 +1,9 @@
+project: savantenvs/osal
+target: fuzz-printf
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-printf/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_printf
+    libfuzzer: true
+    timeout: 10

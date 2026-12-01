@@ -1,0 +1,9 @@
+project: savantenvs/osal
+target: fuzz-sockaddr
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-sockaddr/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_sockaddr
+    libfuzzer: true
+    timeout: 10
